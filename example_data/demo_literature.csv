@@ -1,0 +1,13 @@
+title,abstract,keyword,year
+TP53-BRCA1 DNA repair axis in breast tumors,TP53 cooperates with BRCA1 and ATM in DNA damage repair under breast cancer stress,TP53;BRCA1;ATM;DNA repair,2019
+EGFR and ERBB2 drive receptor signaling,EGFR and ERBB2 jointly activate MAPK1 and AKT1 in epithelial tumor signaling,EGFR;ERBB2;MAPK1;AKT1,2020
+Inflammatory hub around IL6 and STAT3,IL6 stimulates STAT3 and JUN while TNF reinforces the inflammatory response,IL6;STAT3;JUN;TNF,2021
+Apoptosis control by TP53 and BAX,TP53 induces BAX and CASP3 during apoptosis after genotoxic injury,TP53;BAX;CASP3;apoptosis,2021
+PI3K pathway activation in cancer,PIK3CA activates AKT1 and MTOR while PTEN constrains the pathway,PIK3CA;AKT1;MTOR;PTEN,2022
+ER stress links XBP1 and HSPA5,XBP1 coordinates HSPA5 and ATF4 during unfolded protein response,XBP1;HSPA5;ATF4;ER stress,2022
+Cross-talk between EGFR and TP53,EGFR signaling intersects with TP53 and AKT1 in aggressive tumors,EGFR;TP53;AKT1;cancer,2023
+Immune-tumor interaction module,STAT3 connects IL6 with EGFR and AKT1 in tumor inflammation,STAT3;IL6;EGFR;AKT1,2023
+Cell-cycle checkpoint network,CDK1 partners CCNB1 and TP53 at the G2M checkpoint,CDK1;CCNB1;TP53;cell cycle,2024
+Alias test with p53 notation,p53 interacts with BRCA1 and ATM in hereditary cancer,p53;BRCA1;ATM,2024
+Alias test with HER2 notation,HER2 cooperates with EGFR and AKT1 in resistant disease,HER2;EGFR;AKT1,2024
+Stress and survival signaling,ATF4 links HSPA5 with MTOR during adaptive stress,ATF4;HSPA5;MTOR,2024

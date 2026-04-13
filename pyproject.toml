@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litgenemap"
+version = "0.3.0"
+description = "Gene extraction and bibliometric analysis from literature tables"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "LitGeneMap contributors"}]
+license = "MIT"
+keywords = ["gene", "bibliometrics", "literature-mining", "bioinformatics", "co-occurrence"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "openpyxl>=3.1",
+  "networkx>=3.0",
+  "python-louvain>=0.16",
+]
+
+[project.urls]
+Homepage = "https://github.com/whitecrowr/litgenemap"
+Source = "https://github.com/whitecrowr/litgenemap"
+Issues = "https://github.com/whitecrowr/litgenemap/issues"
+
+[project.scripts]
+litgenemap = "litgenemap.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+litgenemap = ["data/default_blacklist.txt"]
